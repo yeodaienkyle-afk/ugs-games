@@ -1,0 +1,24 @@
+# ugs-games
+
+Big game builds for the ugs hub, kept out of `ugs-singlefile` so that repo stays lean and jsdelivr stays happy.
+
+Each mod keeps the same folder name it had in `ugs-singlefile`, so links only change the repo segment:
+
+| game | folder |
+| --- | --- |
+| Because I Like Pink and Blue | `dokidoki/BecauseIlikePinkandBlue-Renpy7Mod/` |
+| A Life With You 4.2.0 (hotfix v3) | `alifewithyou/aLifeWithYou-4.2.0-Py2-Renpy7Mod/` |
+
+Both are full PC releases (Windows, macOS, Linux). Download the folder, unpack it, and run the launcher inside.
+
+In each build the release's single big asset archive (`game/mod_assets.rpa`) is split into parts under
+95 MB (`mod_assets.rpa`, `mod_assets2.rpa`, …) to fit GitHub's 100 MB per-file cap. Ren'Py indexes every
+`.rpa` in the game directory and merges them, so the parts load as one archive and nothing needs rejoining.
+
+Original single-zip downloads live as release assets on `ugs-singlefile`:
+
+- https://github.com/yeodaienkyle-afk/ugs-singlefile/releases/tag/pinkblue-v1
+- https://github.com/yeodaienkyle-afk/ugs-singlefile/releases/tag/alife-v4.2.0
+- https://github.com/yeodaienkyle-afk/ugs-singlefile/releases/tag/poland-v0.9.0
+
+All credit for the mods goes to their creators. Not affiliated with Team Salvato.
