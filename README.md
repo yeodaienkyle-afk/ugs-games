@@ -8,6 +8,7 @@ Each mod keeps the same folder name it had in `ugs-singlefile`, so links only ch
 | --- | --- |
 | Because I Like Pink and Blue | `dokidoki/BecauseIlikePinkandBlue-Renpy7Mod/` |
 | A Life With You 4.2.0 (hotfix v3) | `alifewithyou/aLifeWithYou-4.2.0-Py2-Renpy7Mod/` |
+| DDLCHTSHITPOST | `ddlchtshitpost/DDLCHTSHITPOST-Renpy7Mod/` |
 
 Both are full PC releases (Windows, macOS, Linux). Download the folder, unpack it, and run the launcher inside.
 
