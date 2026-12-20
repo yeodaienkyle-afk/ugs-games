@@ -1,0 +1,9 @@
+
+    1 "I don't think I can do it. Please stop this..."
+    2 "It's not going to stop that way."
+    1 "I don't get it. Why do you do this? Why are you making me watch them suffer?"
+    2 "I am your teacher. This is my instrument to teach you."
+    1 "You're a monster..."
+    2 "Not bad. Maybe you're ready for another step."
+    1 "Another what??"
+    1 "NO! AAAAAAA A A!!"

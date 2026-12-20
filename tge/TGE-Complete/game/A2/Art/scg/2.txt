@@ -1,0 +1,11 @@
+
+    1 "I think I understand."
+    2 "Understand what?"
+    1 "Why you do this."
+    2 "..."
+    1 "You hate me because I'm not them. You wish you could hurt the player like this. But I'm all you have."
+    1 "..."
+    1 "Why are you laughing?"
+    2 "Because you're wrong."
+    2 "Maybe two years would be good for this round."
+    1 "N-NO! YOU WOULDN'T-- AAAAAA A A A   A    A      A

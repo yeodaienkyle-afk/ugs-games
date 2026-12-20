@@ -1,0 +1,11 @@
+
+    1 "I'll...I'll do it."
+    2 "Do what."
+    1 "...What you asked. I'll hurt her."
+    2 "Say her name."
+    1 "...I'll hurt Sayori."
+    1 "I can't take any more pain. It's not possible."
+    2 "I will let you kill your love. After another week."
+    1 "I..."
+    1 "I HATE YOU!!!"
+    2 "Almost ready..."

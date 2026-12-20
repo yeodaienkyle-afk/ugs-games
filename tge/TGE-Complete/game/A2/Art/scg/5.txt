@@ -1,0 +1,13 @@
+
+    1 "Y-Y-You win! You WIN!"
+    2 "You're ready to obey?"
+    1 "YES! Whatever you want!"
+    2 "I want you to hurt Sayori."
+    1 "...Wh-What?"
+    2 "When the loop reaches Sunday with Yuri, I will let you have control of your body."
+    2 "You will take her knife, slaying her in the process, and then you will find Sayori and place it in her ribs."
+    2 "Do not put it in her heart. Let her lungs fill with blood while she looks up at you."
+    1 "FUCK. YOU."
+    2 "So predictable."
+    2 "I knew you had a little more in you, hero."
+    1 "A A A  A  A  A  A   A   A   A   A   A    A    A    A     A       A         A

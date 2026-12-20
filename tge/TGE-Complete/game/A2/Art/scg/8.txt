@@ -1,0 +1,9 @@
+
+    1 "..."
+    2 "Will you do it?"
+    1 "Yes."
+    2 "Good. And?"
+    1 "..."
+    2 "How do you feel about me?"
+    1 "I hate you."
+    2 "Very good. You may kill your love."

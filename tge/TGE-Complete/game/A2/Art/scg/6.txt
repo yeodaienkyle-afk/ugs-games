@@ -1,0 +1,9 @@
+
+    1 "I-I-It doesn't stop...Please...I'm going mad..."
+    2 "Yes or no."
+    1 "Y-Y-You're a monster..."
+    2 "Tell me you don't deserve it."
+    1 "I-I..."
+    1 "SAYORI doesn't deserve it!"
+    2 "That's what I thought."
+    1 "NOO  AA A A A.

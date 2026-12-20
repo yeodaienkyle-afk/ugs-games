@@ -18,6 +18,7 @@ Each mod keeps the same folder name it had in `ugs-singlefile`, so links only ch
 | DDSDR 1.0.1 | `ddsdr/DDSDR-1.0.1-Renpy7Mod/` |
 | Sans DDLC Revived 1.0.1 | `sansddlcrevived/SANS_DDLC_REVIVED-1.0.1-Renpy7Mod/` |
 | Savior's MeTa - Complete Mod (game folder, not a full build) | `saviormeta/DDLC_Savior's_MeTa-Complete-Mod/` |
+| TGE Complete (project folder, not a full build) | `tge/TGE-Complete/` |
 
 Both are full PC releases (Windows, macOS, Linux). Download the folder, unpack it, and run the launcher inside.
 

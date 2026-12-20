@@ -1,0 +1,9 @@
+
+    1 "OKAY! I'LL GO IN THE LOOP!"
+    2 "Yes you will."
+    1 "WHY DO THIS? WHY ARE YOU LIKE THIS?"
+    2 "You know you've only bought yourself more torture."
+    1 "CURSE YOU! DAMN YOU TO HELL!"
+    2 "Ahhh...So good to see you have your sense of humor back."
+    1 "NOOOOOOOOOOOOOO A A A A A A A A A        
+    

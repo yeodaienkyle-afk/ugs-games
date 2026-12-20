@@ -1,0 +1,2 @@
+Lines Per File : 10000
+Image Size : (960, 960)

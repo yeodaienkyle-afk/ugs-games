@@ -1,0 +1,11 @@
+
+    1 "Wh-Why...Why do you delight torturing me?"
+    1 "I'm already broken...I'll do as you ask..."
+    1 "Just...please..."
+    2 "You are ready to obey me as your master?"
+    1 "...Yes."
+    2 "Good."
+    2 "Then will you go back in the loop?"
+    1 "Huh? Why that? I thought we'd gone past that..."
+    2 "Are you questioning me?"
+    1 "N-N-No, I'm sorry-- AAAA AA A A A A A  A AA.
