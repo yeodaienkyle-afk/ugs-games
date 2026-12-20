@@ -16,6 +16,7 @@ Each mod keeps the same folder name it had in `ugs-singlefile`, so links only ch
 | Doki Doki Salv Remake DDMC 1.2 | `dokidokisalvremake/DokiDokiSalvRemakeFINALDDMC-ReleaseDDMC1.2-Renpy7Mod/` |
 | Purist Mod 1.1.1 (game folder, not a full build) | `puristmod/PuristMod-1.1.1-Renpy7Mod/` |
 | DDSDR 1.0.1 | `ddsdr/DDSDR-1.0.1-Renpy7Mod/` |
+| Sans DDLC Revived 1.0.1 | `sansddlcrevived/SANS_DDLC_REVIVED-1.0.1-Renpy7Mod/` |
 
 Both are full PC releases (Windows, macOS, Linux). Download the folder, unpack it, and run the launcher inside.
 
