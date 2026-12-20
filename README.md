@@ -17,6 +17,7 @@ Each mod keeps the same folder name it had in `ugs-singlefile`, so links only ch
 | Purist Mod 1.1.1 (game folder, not a full build) | `puristmod/PuristMod-1.1.1-Renpy7Mod/` |
 | DDSDR 1.0.1 | `ddsdr/DDSDR-1.0.1-Renpy7Mod/` |
 | Sans DDLC Revived 1.0.1 | `sansddlcrevived/SANS_DDLC_REVIVED-1.0.1-Renpy7Mod/` |
+| Savior's MeTa - Complete Mod (game folder, not a full build) | `saviormeta/DDLC_Savior's_MeTa-Complete-Mod/` |
 
 Both are full PC releases (Windows, macOS, Linux). Download the folder, unpack it, and run the launcher inside.
 
