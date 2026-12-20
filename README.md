@@ -12,6 +12,7 @@ Each mod keeps the same folder name it had in `ugs-singlefile`, so links only ch
 | SAVE The Literature Club 1.0.0 | `savetheliteratureclub/SAVETheLiteratureClub-1.0.0/` |
 | SelfEmbodiment 1.0 | `selfembodiment/SelfEmbodiment-1.0-Renpy7Mod/` |
 | Doki Doki Fine Date | `dokidokifinedate/DokiDokiFineDate-Renpy7Mod/` |
+| World of Dreams: Act 1 v1.4 | `worldofdreams/World Of Dreams Version 1.4/` |
 
 Both are full PC releases (Windows, macOS, Linux). Download the folder, unpack it, and run the launcher inside.
 
