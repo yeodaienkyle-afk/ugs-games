@@ -13,6 +13,7 @@ Each mod keeps the same folder name it had in `ugs-singlefile`, so links only ch
 | SelfEmbodiment 1.0 | `selfembodiment/SelfEmbodiment-1.0-Renpy7Mod/` |
 | Doki Doki Fine Date | `dokidokifinedate/DokiDokiFineDate-Renpy7Mod/` |
 | World of Dreams: Act 1 v1.4 | `worldofdreams/World Of Dreams Version 1.4/` |
+| Doki Doki Salv Remake DDMC 1.2 | `dokidokisalvremake/DokiDokiSalvRemakeFINALDDMC-ReleaseDDMC1.2-Renpy7Mod/` |
 
 Both are full PC releases (Windows, macOS, Linux). Download the folder, unpack it, and run the launcher inside.
 
