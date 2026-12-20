@@ -1,0 +1,44 @@
+Doki Doki Fine Date mod by Kermit
+
+Artist Credits
+*Monika Kiss art by ionix - https://x.com/ionix110
+*Monika Menu Art by Jammyst- https://x.com/Jamystake
+
+Background Credits
+*city1, city2, library, park2, residential_d, street1, street2, street3 by https://quunplant.booth.pm/ - みにくる
+*house 1 by https://shounensha.booth.pm/ - shounensha
+*monikahouse kjkjmulo for Convergence Chapter I. Provided by Team Hope.
+*menu, park1 by UNCLE MUGEN'S FREE VN (OELVN) RESOURCES - mugenjohncel
+*park 3  by Kimagure After
+
+Gui Credits
+*Edited Textboxs by ComboDev https://www.youtube.com/@combodev
+*Kosugi Maru-Regular Font by Designed by MOTOYA
+*OpenSans-CondBold by Digitized data copyright © 2010-2011, Google Corporation.
+*OpenSans-CondLightItalic by Digitized data copyright © 2010-2011, Google Corporation.
+
+Script Credits
+*ExPoser Previewer by GanstaKingofSA - https://www.reddit.com/user/GanstaKingofSA/
+*MPT by chronoshag - https://www.reddit.com/user/chronoshag/
+*The Better EMR Phone by Elckarow - https://www.reddit.com/user/Elckarow/
+
+DDLC Mod Template 2.0  
+*by u/GanstaKingofSA https://github.com/Bronya-Rand/DDLCModTemplate2.0/releases/tag/5.0.1
+
+Audio
+*Doki Doki Re-Arranged Music Covers by DanFourts
+*Healing Mist from Convergence (Protagonist's Theme) by Fumi
+*Main Menu Remix by Nik https://www.youtube.com/channel/UCHpAZrPsc_cPsHQfGf0QRsA
+*Monika Before Story by Campinkarl - https://campinkarl.wordpress.com/2021/05/23/monika-before-story/
+
+Sfx
+*Electronic alarm by Joseph SARDIN - https://bigsoundbank.com/electronic-alarm-buzzer-1-s0035.html
+
+Special Thanks
+R-TwoSix
+Doki Doki DaEs 
+V
+Jamyst
+Ionix
+
+Sorry if anyone was inadvertently missed, please let me know and I’ll add them to the credits.
