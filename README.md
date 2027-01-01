@@ -14,6 +14,7 @@ Each mod keeps the same folder name it had in `ugs-singlefile`, so links only ch
 | Doki Doki Fine Date | `dokidokifinedate/DokiDokiFineDate-Renpy7Mod/` |
 | World of Dreams: Act 1 v1.4 | `worldofdreams/World Of Dreams Version 1.4/` |
 | Doki Doki Salv Remake DDMC 1.2 | `dokidokisalvremake/DokiDokiSalvRemakeFINALDDMC-ReleaseDDMC1.2-Renpy7Mod/` |
+| Hey Dadsuki, Actions have Consequences! | `dadsuki-actions-have-consequences/` |
 | Purist Mod 1.1.1 (game folder, not a full build) | `puristmod/PuristMod-1.1.1-Renpy7Mod/` |
 | DDSDR 1.0.1 | `ddsdr/DDSDR-1.0.1-Renpy7Mod/` |
 | Sans DDLC Revived 1.0.1 | `sansddlcrevived/SANS_DDLC_REVIVED-1.0.1-Renpy7Mod/` |
